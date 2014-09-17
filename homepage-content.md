@@ -38,12 +38,12 @@ Text(about 150 characters): "Teamboard is an open source realtime collaboration 
 Small header: "Debian package repository for TOAS"
 Text: "The repository enables open source community to install and deploy Tieto Open Application Suite for Ubuntu Linux."
 
-Small header: "Unity case?"
-Text: ""
+Small header: "Unity3D mockup"
+Text: "Simulation of prototypes in a “natural” environment using Unity3D as the rendering engine. "
 
 Other works?
 
-_button, do we need button here, we don't have works-page?_
+_button, do we need button here? We don't have works-page at this point._
 
 ## Partners and logos:
 Header: "Our partners"
