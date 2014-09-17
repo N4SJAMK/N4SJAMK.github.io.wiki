@@ -39,3 +39,29 @@ Text: ""
 
 Small header: ""
 Text: ""
+
+_button, do we need button here, we don't have works-page?_
+
+## Partners and logos:
+Header: "Our partners"
+
+_What partners do we have?_
+
+Partner:""
+Partner:""
+Partner:""
+Partner:""
+
+## Great last words:
+""
+
+## Contact information and address:
+Header: ""
+_contact form, button "Send"_
+
+Address: "Piippukatu 2, 40100 Jyväskylä, Finland"
+
+_buttons to: github, where else?_
+
+## Footer:
+Text: "© N4S@JAMK 2014. All rights reserved."
