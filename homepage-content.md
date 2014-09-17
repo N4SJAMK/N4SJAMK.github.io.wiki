@@ -1,8 +1,8 @@
 ## Catchy slogan, what we do, how we do it (about 50 characters):
 ""
 
-## Who are we and what is the N4S, about the project:
-Header (about 30-40 characters): ""
+## Who are we and what is the N4S-Program, about the project:
+Header (about 30-40 characters): "Speeding the digital economy together."
 Text (about 150-300 characters): ""
 
 _button "more about N4S" goes to www.n4s.fi_
@@ -29,17 +29,19 @@ People missing: Simo Juhajoki/ , Ville Hujanen/
 
 ## What have we done, what are we doing:
 
-Big header: ""
+Big header: "Out way to success" or ""
 Text on the right:""
 
-Small header: ""
+Small header: "Teamboard"
 Text: ""
 
-Small header: ""
+Small header: "TOAS?"
 Text: ""
 
-Small header: ""
+Small header: "Unity case?"
 Text: ""
+
+Other works?
 
 _button, do we need button here, we don't have works-page?_
 
