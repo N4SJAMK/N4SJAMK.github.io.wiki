@@ -33,10 +33,10 @@ Big header: "Out way to success" or ""
 Text on the right:""
 
 Small header: "Teamboard"
-Text: ""
+Text(about 150 characters): "Teamboard is an open source realtime collaboration tool for teams. It targets primarily tablet and desktop users to enable all team members to participate."
 
-Small header: "TOAS?"
-Text: ""
+Small header: "Debian package repository for TOAS"
+Text: "The repository enables open source community to install and deploy Tieto Open Application Suite for Ubuntu Linux."
 
 Small header: "Unity case?"
 Text: ""
