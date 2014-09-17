@@ -14,15 +14,15 @@ _Team member name and title (Designer, Developer...)_
 
 Member, title:"Heli Sutinen/ graphic design"
 Member, title:"Henri Tervakoski/ cloud intra, automation"
-Member, title:"Janne Alatalo/ TDD, automation"
+Member, title:"Janne Alatalo/ tdd, automation"
 Member, title:"Jarmo Viinikanoja/ network specialist"
 Member, title:"Jouni Huotari/ project manager"
 Member, title:"Marko Rintamäki/ product owner"
 Member, title:"Niko Korhonen/ test automation specialist"
 Member, title:"Paavo Nelimarkka/ product owner"
 Member, title:"Petri Matilainen/ test automation"
-Member, title:"Taneli Hartikainen/ TDD, web development"
-Member, title:"Teemu Laukka/ TDD, unity"
+Member, title:"Taneli Hartikainen/ tdd, web development"
+Member, title:"Teemu Laukka/ tdd, unity"
 Member, title:"Tero Oinonen/ cloud intra, automation"
 
 People missing: Simo, Ville Hujanen
