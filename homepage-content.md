@@ -1,30 +1,31 @@
-## Catchy slogan, what we do, how we do it:
+## Catchy slogan, what we do, how we do it (about 50 characters):
 ""
 
 ## Who are we and what is the N4S, about the project:
-""
+Header (about 30-40 characters): ""
+Text (about 150-300 characters): ""
 
 _button "more about N4S" goes to www.n4s.fi_
 
 ## Team introduction
-Header:
+Header: "Agile by nature"/""
 
 _Team member name and title (Designer, Developer...)_
 
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
-Member, title:""
+Member, title:"Heli Sutinen/ graphic design"
+Member, title:"Henri Tervakoski/ cloud intra, automation"
+Member, title:"Janne Alatalo/ TDD, automation"
+Member, title:"Jarmo Viinikanoja/ network specialist"
+Member, title:"Jouni Huotari/ project manager"
+Member, title:"Marko Rintamäki/ product owner"
+Member, title:"Niko Korhonen/ test automation specialist"
+Member, title:"Paavo Nelimarkka/ product owner"
+Member, title:"Petri Matilainen/ test automation"
+Member, title:"Taneli Hartikainen/ TDD, web development"
+Member, title:"Teemu Laukka/ TDD, unity"
+Member, title:"Tero Oinonen/ cloud intra, automation"
 
-People missing:
+People missing: Simo, Ville Hujanen
 
 ## What have we done, what are we doing:
 
