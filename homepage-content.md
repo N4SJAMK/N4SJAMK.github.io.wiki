@@ -25,7 +25,7 @@ Member, title:"Taneli Hartikainen/ tdd, web development"
 Member, title:"Teemu Laukka/ tdd, unity"
 Member, title:"Tero Oinonen/ cloud intra, automation"
 
-People missing: Simo, Ville Hujanen
+People missing: Simo Juhajoki/ , Ville Hujanen/ 
 
 ## What have we done, what are we doing:
 
