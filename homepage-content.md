@@ -2,7 +2,7 @@
 ""
 
 ## Who are we and what is the N4S-Program, about the project:
-Header (about 30-40 characters): "Speeding the digital economy together."/"Get up, speed up."
+Header (about 30-40 characters): "Speeding the digital economy together."/"Get up, speed up!"
 Text (about 150-300 characters): "We are a group of experts working for simple target: Speeding up your development! Our main target is to research, develop, and invent solutions in collaboration with Digile N4S-Program partners."
 
 _button "more about N4S" goes to www.n4s.fi_
@@ -30,7 +30,7 @@ People missing: Simo Juhajoki/ , Ville Hujanen/
 ## What have we done, what are we doing:
 
 Big header: "We build experiences"
-Text on the right:"Here is collection of works done during the N4S-Program. "
+Text on the right:"Yes, we build products and experiences. Here is collection of works done with N4S@JAMK and Summer Factory 2014 teams during the N4S-Program. "
 
 Small header: "Teamboard"
 Text(about 150 characters): "Teamboard is an open source realtime collaboration tool for teams. It targets primarily tablet and desktop users to enable all team members to participate."
@@ -56,7 +56,7 @@ Partner:""
 Partner:""
 
 ## Great last words:
-"We are looking for talents all the time. If you have the urge to stay on top of the IT evolution, we would like to hear from you. And if you just want to come and say hello, we are in with that also. Let's improve the process of software delivery together. We have coffee!"
+"We are looking for talents all the time. If you have the urge to stay on top of the IT evolution, we would like to hear from you. And if you just want to come and say hello, we are in with that also. Let's improve the process of software delivery together. We have coffee, you can bring some korvapuusti!"
 
 ## Contact information and address:
 Header: "Contact", "Address"
