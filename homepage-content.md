@@ -2,13 +2,13 @@
 ""
 
 ## Who are we and what is the N4S-Program, about the project:
-Header (about 30-40 characters): "Speeding the digital economy together."
-Text (about 150-300 characters): ""
+Header (about 30-40 characters): "Speeding the digital economy together."/"Get up, speed up."
+Text (about 150-300 characters): "We are a group of students and mentors working for simple target: Speeding up your development! Out main target is to research, develop, and invent solutions in collaboration with Digile N4S-Program partners."
 
 _button "more about N4S" goes to www.n4s.fi_
 
 ## Team introduction
-Header: "Agile by nature"/""
+Header: "Agile by nature"/"Meet our team"
 
 _Team member name and title (Designer, Developer...)_
 
@@ -29,8 +29,8 @@ People missing: Simo Juhajoki/ , Ville Hujanen/
 
 ## What have we done, what are we doing:
 
-Big header: "Out way to success" or ""
-Text on the right:""
+Big header: "We build experiences"
+Text on the right:"Here is collection of works done during the N4S-Program. "
 
 Small header: "Teamboard"
 Text(about 150 characters): "Teamboard is an open source realtime collaboration tool for teams. It targets primarily tablet and desktop users to enable all team members to participate."
@@ -46,7 +46,7 @@ Other works?
 _button, do we need button here? We don't have works-page at this point._
 
 ## Partners and logos:
-Header: "Our partners"
+Header: "Collaborating with"
 
 _What partners do we have?_
 
@@ -59,7 +59,7 @@ Partner:""
 ""
 
 ## Contact information and address:
-Header: ""
+Header: "Contact", "Address"
 _contact form, button "Send"_
 
 Address: "Piippukatu 2, 40100 Jyväskylä, Finland"
