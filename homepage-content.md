@@ -3,7 +3,7 @@
 
 ## Who are we and what is the N4S-Program, about the project:
 Header (about 30-40 characters): "Speeding the digital economy together."/"Get up, speed up."
-Text (about 150-300 characters): "We are a group of students and mentors working for simple target: Speeding up your development! Our main target is to research, develop, and invent solutions in collaboration with Digile N4S-Program partners."
+Text (about 150-300 characters): "We are a group of experts working for simple target: Speeding up your development! Our main target is to research, develop, and invent solutions in collaboration with Digile N4S-Program partners."
 
 _button "more about N4S" goes to www.n4s.fi_
 
