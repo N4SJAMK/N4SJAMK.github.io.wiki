@@ -8,7 +8,7 @@ Text (about 150-300 characters): "We are a group of experts working for simple t
 _button "more about N4S" goes to www.n4s.fi_
 
 ## Team introduction
-Header: "Agile by nature"/"Meet our team"
+Header: "Meet our team"
 
 _Team member name and title (Designer, Developer...)_
 
@@ -64,6 +64,7 @@ Header: "Contact"
 Text: "n4sjamk@gmail.com" "Piippukatu 2, 40100 Jyväskylä, Finland"
 
 Header: "Find us"
+
 _buttons to: github, where else?_
 
 ## Footer:
