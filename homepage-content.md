@@ -46,7 +46,7 @@ Other works?
 _button, do we need button here? We don't have works-page at this point._
 
 ## Partners and logos:
-Header: "Collaborating with"
+Header: "Supported by"
 
 _What partners do we have?_
 
@@ -59,11 +59,11 @@ Partner:""
 "We are looking for talents all the time. If you have the urge to stay on top of the IT evolution, we would like to hear from you. And if you just want to come and say hello, we are in with that also. Let's improve the process of software delivery together. We have coffee, you can bring some korvapuusti!"
 
 ## Contact information and address:
-Header: "Contact", "Address"
-_contact form, button "Send"_
+Header: "Contact"
 
-Address: "Piippukatu 2, 40100 Jyväskylä, Finland"
+Text: "n4sjamk@gmail.com" "Piippukatu 2, 40100 Jyväskylä, Finland"
 
+Header: "Find us"
 _buttons to: github, where else?_
 
 ## Footer:
