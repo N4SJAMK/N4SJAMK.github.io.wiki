@@ -24,16 +24,15 @@ Member, title:"Petri Matilainen/ test automation"
 Member, title:"Taneli Hartikainen/ tdd, web development"
 Member, title:"Teemu Laukka/ tdd, unity"
 Member, title:"Tero Oinonen/ cloud intra, automation"
-
-People missing: Simo Juhajoki/ , Ville Hujanen/ 
+Member, title:"Mika Holm/ feedback specialist"
 
 ## What have we done, what are we doing:
 
 Big header: "We build experiences"
-Text on the right:"Yes, we build products and experiences. Here is collection of works done with N4S@JAMK and Summer Factory 2014 teams during the N4S-Program. "
+Text on the right:"Yes, we build products and experiences. Here is collection of works done with N4S@JAMK and Challenge Factory 2014 teams during the N4S-Program. "
 
-Small header: "Teamboard"
-Text(about 150 characters): "Teamboard is an open source realtime collaboration tool for teams. It targets primarily tablet and desktop users to enable all team members to participate."
+Small header: "Contriboard"
+Text(about 150 characters): "Contriboard is an open source realtime collaboration tool for teams. It targets primarily tablet and desktop users to enable all team members to participate."
 
 Small header: "Debian package repository for TOAS"
 Text: "The repository enables open source community to install and deploy Tieto Open Application Suite for Ubuntu Linux."
@@ -68,4 +67,4 @@ Header: "Find us"
 _buttons to: github, where else?_
 
 ## Footer:
-Text: "© N4S@JAMK 2014. All rights reserved."
+Text: "© N4S@JAMK 2015. All rights reserved."
